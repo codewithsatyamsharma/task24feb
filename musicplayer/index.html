@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="music-container">
+        <div class="player-section">
+            <div class="img-container">
+                <img  src="./music/png-clipart-painted-black-music-cassettes-round-black-removebg-preview.png" alt="Song Cover">
+            </div>
+            <h2 id="title">Song Title</h2>
+            <h3 id="artist">Artist Name</h3>
+
+            <div class="controls">
+                <button id="prev" class="action-btn">⏮️</button>
+                <button id="play" class="action-btn play-btn">▶️</button>
+                <button id="next" class="action-btn">⏭️</button>
+            </div>
+            
+            <audio id="audio" src=""></audio>
+        </div>
+
+        <div class="playlist-section">
+            <h3>My Playlist</h3>
+            <ul id="playlist-list">
+                </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
